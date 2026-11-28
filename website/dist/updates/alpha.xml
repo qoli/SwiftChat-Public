@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (79) Alpha</title><description>- 啟用並驗證 SSH 主機後，助理可以在對話的工作檔案與 SSH 主機之間上傳或下載單一檔案。
-- 檔案以位元組直接傳輸，不經過模型內容，二進位檔也能完整搬移。
-- 已存在的目標檔案預設保留，需明確允許才會覆寫；遠端覆寫需伺服器支援 SFTP posix-rename。
-- 本機缺少的上層資料夾會自動建立，遠端上層資料夾需先存在；`/memory` 對話紀錄只能上傳，不能作為下載目的地。
-- 傳輸先寫入暫存檔，完成後才發佈；若中途中斷，結果可能不確定。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.79/SwiftChat-0.1.0-79-macOS.zip" length="32757477" type="application/octet-stream" sparkle:version="79" sparkle:shortVersionString="0.1.0" sparkle:edSignature="McPragRiQNUN6fGhmt1boCIpN/dasrKfeRrens5QO1hUSYzrHYvJkgUE53ZvbmZfaI8jyFK44J24tveAbI9QDQ==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (81) Alpha</title><description>- 送出訊息後、助理開始回覆前，輸入框上方會顯示等待回覆的呼吸光球。
+- 活動列表新增撰寫回覆與瀏覽器操作的光球，標題與預覽對齊排列；只有目前步驟的光球會持續動畫。
+- 模型回傳空白內容時，會在同一輪自動重試，減少回覆中斷。
+- 修正對話捲動時，底部浮動按鈕位置偏移的問題。
+- 助理產生互動介面後，會先檢查實際渲染結果才完成回覆；失敗時可修正或替換，仍未解決則需明確說明失敗。這項檢查只確認初始渲染，不保證計算或互動結果。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.81/SwiftChat-0.1.0-81-macOS.zip" length="32869826" type="application/octet-stream" sparkle:version="81" sparkle:shortVersionString="0.1.0" sparkle:edSignature="dABDYrRUb7qR42Nm4kr90hOLgYuEwCF28gI15d2NSp8ToL7qzX6DjDWjGqiKIK6mEFoOzahrumfretBzBmenAw==" /></item></channel></rss>
