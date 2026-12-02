@@ -1,6 +1,3 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (81) Alpha</title><description>- 送出訊息後、助理開始回覆前，輸入框上方會顯示等待回覆的呼吸光球。
-- 活動列表新增撰寫回覆與瀏覽器操作的光球，標題與預覽對齊排列；只有目前步驟的光球會持續動畫。
-- 模型回傳空白內容時，會在同一輪自動重試，減少回覆中斷。
-- 修正對話捲動時，底部浮動按鈕位置偏移的問題。
-- 助理產生互動介面後，會先檢查實際渲染結果才完成回覆；失敗時可修正或替換，仍未解決則需明確說明失敗。這項檢查只確認初始渲染，不保證計算或互動結果。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.81/SwiftChat-0.1.0-81-macOS.zip" length="32869826" type="application/octet-stream" sparkle:version="81" sparkle:shortVersionString="0.1.0" sparkle:edSignature="dABDYrRUb7qR42Nm4kr90hOLgYuEwCF28gI15d2NSp8ToL7qzX6DjDWjGqiKIK6mEFoOzahrumfretBzBmenAw==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (83) Alpha</title><description>- 送出期間，送出鈕不再變成旋轉的活動指示，而是保持顯示並停用。
+- 生成回覆時，停止鈕不再有旋轉外框，圖示大小與送出鈕一致。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.83/SwiftChat-0.1.0-83-macOS.zip" length="32861394" type="application/octet-stream" sparkle:version="83" sparkle:shortVersionString="0.1.0" sparkle:edSignature="0P99s/S8gJVu/Znyf8osvTErN2YljPJ2zMA1FmqHP3CB37SuWNs/nygngkHWVBCdhAOCVsx16l3ra+cgVCKwCQ==" /></item></channel></rss>

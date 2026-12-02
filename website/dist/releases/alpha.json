@@ -3,14 +3,14 @@
   "channel": "alpha",
   "platform": "macos",
   "version": "0.1.0",
-  "build": "81",
-  "tag": "v0.1.0-alpha.81",
-  "publishedAt": "2026-11-28T21:14:22.831041Z",
-  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.81",
-  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.81/SwiftChat-0.1.0-81-macOS.zip",
-  "sha256": "a17f1d0f9a97dbc4be251355d4b9abfe0b6580a865fa3090df5778681bc33c66",
-  "length": 32869826,
-  "sparkleEdSignature": "dABDYrRUb7qR42Nm4kr90hOLgYuEwCF28gI15d2NSp8ToL7qzX6DjDWjGqiKIK6mEFoOzahrumfretBzBmenAw==",
+  "build": "83",
+  "tag": "v0.1.0-alpha.83",
+  "publishedAt": "2026-12-02T06:31:50.037099Z",
+  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.83",
+  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.83/SwiftChat-0.1.0-83-macOS.zip",
+  "sha256": "f7b269d34871cc64da9b9c207769b4841fb0d62f39c415c400250112bace50eb",
+  "length": 32861394,
+  "sparkleEdSignature": "0P99s/S8gJVu/Znyf8osvTErN2YljPJ2zMA1FmqHP3CB37SuWNs/nygngkHWVBCdhAOCVsx16l3ra+cgVCKwCQ==",
   "minimumSystemVersion": "26.0",
-  "notes": "- \u9001\u51fa\u8a0a\u606f\u5f8c\u3001\u52a9\u7406\u958b\u59cb\u56de\u8986\u524d\uff0c\u8f38\u5165\u6846\u4e0a\u65b9\u6703\u986f\u793a\u7b49\u5f85\u56de\u8986\u7684\u547c\u5438\u5149\u7403\u3002\n- \u6d3b\u52d5\u5217\u8868\u65b0\u589e\u64b0\u5beb\u56de\u8986\u8207\u700f\u89bd\u5668\u64cd\u4f5c\u7684\u5149\u7403\uff0c\u6a19\u984c\u8207\u9810\u89bd\u5c0d\u9f4a\u6392\u5217\uff1b\u53ea\u6709\u76ee\u524d\u6b65\u9a5f\u7684\u5149\u7403\u6703\u6301\u7e8c\u52d5\u756b\u3002\n- \u6a21\u578b\u56de\u50b3\u7a7a\u767d\u5167\u5bb9\u6642\uff0c\u6703\u5728\u540c\u4e00\u8f2a\u81ea\u52d5\u91cd\u8a66\uff0c\u6e1b\u5c11\u56de\u8986\u4e2d\u65b7\u3002\n- \u4fee\u6b63\u5c0d\u8a71\u6372\u52d5\u6642\uff0c\u5e95\u90e8\u6d6e\u52d5\u6309\u9215\u4f4d\u7f6e\u504f\u79fb\u7684\u554f\u984c\u3002\n- \u52a9\u7406\u7522\u751f\u4e92\u52d5\u4ecb\u9762\u5f8c\uff0c\u6703\u5148\u6aa2\u67e5\u5be6\u969b\u6e32\u67d3\u7d50\u679c\u624d\u5b8c\u6210\u56de\u8986\uff1b\u5931\u6557\u6642\u53ef\u4fee\u6b63\u6216\u66ff\u63db\uff0c\u4ecd\u672a\u89e3\u6c7a\u5247\u9700\u660e\u78ba\u8aaa\u660e\u5931\u6557\u3002\u9019\u9805\u6aa2\u67e5\u53ea\u78ba\u8a8d\u521d\u59cb\u6e32\u67d3\uff0c\u4e0d\u4fdd\u8b49\u8a08\u7b97\u6216\u4e92\u52d5\u7d50\u679c\u3002"
+  "notes": "- \u9001\u51fa\u671f\u9593\uff0c\u9001\u51fa\u9215\u4e0d\u518d\u8b8a\u6210\u65cb\u8f49\u7684\u6d3b\u52d5\u6307\u793a\uff0c\u800c\u662f\u4fdd\u6301\u986f\u793a\u4e26\u505c\u7528\u3002\n- \u751f\u6210\u56de\u8986\u6642\uff0c\u505c\u6b62\u9215\u4e0d\u518d\u6709\u65cb\u8f49\u5916\u6846\uff0c\u5716\u793a\u5927\u5c0f\u8207\u9001\u51fa\u9215\u4e00\u81f4\u3002"
 }
