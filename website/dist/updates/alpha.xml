@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (85) Alpha</title><description>- SSH 工作階段預設會在遠端主機建立並進入 ~/SwiftChat，指令與產生的檔案都從這個資料夾開始。
-- 該資料夾若有 AGENTS.md，SwiftChat 會在產生回覆前讀取，套用到 ~/SwiftChat 內的 SSH 工作；你的指示與 SwiftChat 的工具權限仍優先。
-- SSH 設定新增「Use SwiftChat Working Directory」開關，預設開啟；關閉後新的工作階段回到 SSH 帳號的家目錄。
-- ~/SwiftChat/AGENTS.md 需為一般檔案且不超過 SSH 輸出上限，否則該次回覆會失敗。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.85/SwiftChat-0.1.0-85-macOS.zip" length="32878825" type="application/octet-stream" sparkle:version="85" sparkle:shortVersionString="0.1.0" sparkle:edSignature="8GxGXt2BKnaGxpHl1o4oty4ZZxvnW/wqlrRhJUjUEAFYNjvTspYI3rYk8M1poKe0ntmH4q3QhUPqdF2TO4FdAg==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (86) Alpha</title><description>- 支援 Telegram 新版本機資料格式，更新後仍可讀取本機快取訊息與完成快取圖片的 OCR。
+- 若 Telegram 的本機金鑰改由裝置專屬保護，改用輔助使用權限讀取前景對話中已載入的訊息；需開啟要擷取的對話、關閉對話框並允許輔助使用。
+- 相容擷取時，畫面中可見的照片需允許螢幕錄製，才會擷取畫面並以裝置端 OCR 辨識；畫面外的照片要捲回可視範圍才能辨識。
+- 相容擷取只涵蓋畫面已載入的訊息，未必是最新或完整對話；OCR 文字可能有辨識誤差，擷取前請確認顯示的對話名稱。
+- SSH 工作區不再自動讀取遠端 ~/SwiftChat/AGENTS.md 並加入模型請求。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.86/SwiftChat-0.1.0-86-macOS.zip" length="32963290" type="application/octet-stream" sparkle:version="86" sparkle:shortVersionString="0.1.0" sparkle:edSignature="Rw31QKkxzxJn9XRA1TpAN4bSrrGZZ6cMXHfY5y8KjtLi08Ey9VqKK0HvgP1vYoaP+f+Mcx51y0fPGHIGduwjAA==" /></item></channel></rss>
