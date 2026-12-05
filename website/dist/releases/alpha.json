@@ -3,14 +3,14 @@
   "channel": "alpha",
   "platform": "macos",
   "version": "0.1.0",
-  "build": "84",
-  "tag": "v0.1.0-alpha.84",
-  "publishedAt": "2026-12-03T21:31:01.037881Z",
-  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.84",
-  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.84/SwiftChat-0.1.0-84-macOS.zip",
-  "sha256": "47d033456b0d8e52bc2035657de1dfc6106a786dd46dda47852212d20a7193d4",
-  "length": 32862649,
-  "sparkleEdSignature": "WfOiXr8nGK8UdqoU1gHVDINJAjwmTcIZvvNlYrbIRxHkoo+XyiG6k4JaAp9vTOs83Xc+42VO2rLB8VbBbi5WBA==",
+  "build": "85",
+  "tag": "v0.1.0-alpha.85",
+  "publishedAt": "2026-12-05T05:02:57.247078Z",
+  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.85",
+  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.85/SwiftChat-0.1.0-85-macOS.zip",
+  "sha256": "81825bbe91e9e82154f82971474cac19f1143125ecab39942d7e671e8099b046",
+  "length": 32878825,
+  "sparkleEdSignature": "8GxGXt2BKnaGxpHl1o4oty4ZZxvnW/wqlrRhJUjUEAFYNjvTspYI3rYk8M1poKe0ntmH4q3QhUPqdF2TO4FdAg==",
   "minimumSystemVersion": "26.0",
-  "notes": "- \u6a21\u578b\u56de\u8986\u7684\u9577\u5ea6\u4e0a\u9650\u6539\u70ba\u63a1\u7528\u6a21\u578b\u672c\u8eab\u7684\u6700\u5927\u8f38\u51fa\u8a2d\u5b9a\uff0c\u4e0d\u518d\u4e00\u5f8b\u505c\u5728 16,384 \u500b token\uff1b\u4e0a\u9650\u8f03\u9ad8\u7684\u6a21\u578b\u53ef\u4ee5\u7522\u751f\u66f4\u5b8c\u6574\u7684\u9577\u56de\u8986\u3002\n- \u56de\u8986\u5728\u7522\u751f\u5de5\u5177\u547c\u53eb\u6642\u9054\u5230\u8f38\u51fa\u4e0a\u9650\uff0c\u6703\u986f\u793a\u932f\u8aa4\uff0c\u4e14\u9019\u4e9b\u5de5\u5177\u547c\u53eb\u4e0d\u6703\u57f7\u884c\u3002"
+  "notes": "- SSH \u5de5\u4f5c\u968e\u6bb5\u9810\u8a2d\u6703\u5728\u9060\u7aef\u4e3b\u6a5f\u5efa\u7acb\u4e26\u9032\u5165 ~/SwiftChat\uff0c\u6307\u4ee4\u8207\u7522\u751f\u7684\u6a94\u6848\u90fd\u5f9e\u9019\u500b\u8cc7\u6599\u593e\u958b\u59cb\u3002\n- \u8a72\u8cc7\u6599\u593e\u82e5\u6709 AGENTS.md\uff0cSwiftChat \u6703\u5728\u7522\u751f\u56de\u8986\u524d\u8b80\u53d6\uff0c\u5957\u7528\u5230 ~/SwiftChat \u5167\u7684 SSH \u5de5\u4f5c\uff1b\u4f60\u7684\u6307\u793a\u8207 SwiftChat \u7684\u5de5\u5177\u6b0a\u9650\u4ecd\u512a\u5148\u3002\n- SSH \u8a2d\u5b9a\u65b0\u589e\u300cUse SwiftChat Working Directory\u300d\u958b\u95dc\uff0c\u9810\u8a2d\u958b\u555f\uff1b\u95dc\u9589\u5f8c\u65b0\u7684\u5de5\u4f5c\u968e\u6bb5\u56de\u5230 SSH \u5e33\u865f\u7684\u5bb6\u76ee\u9304\u3002\n- ~/SwiftChat/AGENTS.md \u9700\u70ba\u4e00\u822c\u6a94\u6848\u4e14\u4e0d\u8d85\u904e SSH \u8f38\u51fa\u4e0a\u9650\uff0c\u5426\u5247\u8a72\u6b21\u56de\u8986\u6703\u5931\u6557\u3002"
 }
