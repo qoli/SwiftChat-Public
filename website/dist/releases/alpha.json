@@ -3,14 +3,14 @@
   "channel": "alpha",
   "platform": "macos",
   "version": "0.1.0",
-  "build": "89",
-  "tag": "v0.1.0-alpha.89",
-  "publishedAt": "2026-12-11T11:04:22.821970Z",
-  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.89",
-  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.89/SwiftChat-0.1.0-89-macOS.zip",
-  "sha256": "8c7f784d667788ec7e4d8d9986c7165592c165f37a099d3729880def62aa28bd",
-  "length": 32965554,
-  "sparkleEdSignature": "BiGeZFnX7D1TgqbO2ElPswl/aFNU3tjbF16xMhAaGiD0fQVSgybcX42w86dzr9/nOO3ujJ//TaSyrJwajpdiDA==",
+  "build": "90",
+  "tag": "v0.1.0-alpha.90",
+  "publishedAt": "2026-12-12T09:09:39.491964Z",
+  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.90",
+  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.90/SwiftChat-0.1.0-90-macOS.zip",
+  "sha256": "92f3b60f5ee95f0bbf9ca315614f575b44c5a4ea771237528dc8cadabc838dfe",
+  "length": 30329359,
+  "sparkleEdSignature": "QyvvCPQRmHAyieSDG62Ttnw2R6PZKbZW+aa3P879SgIq08Xv8Y1YOwfD/Q6GUyA4RVjeGr99cyzPyK2bhL1CBA==",
   "minimumSystemVersion": "26.0",
-  "notes": "\u4fee\u6b63 ChatGPT Desktop \u90e8\u5206\u7248\u672c\u4e2d\uff0cWork with Apps \u56e0\u8b80\u4e0d\u5230\u5c0d\u8a71\u6a19\u984c\u800c\u7121\u6cd5\u8fa8\u8b58\u76ee\u524d\u53ef\u898b\u5c0d\u8a71\u7684\u554f\u984c\u3002"
+  "notes": "\u4ee5 Work with Apps \u9023\u63a5 ChatGPT Desktop \u6642\uff0c\u6700\u5f8c\u4e00\u5247\u8a0a\u606f\u542b\u6709\u6a94\u6848\u6216\u5716\u7247\u9644\u4ef6\u4e5f\u80fd\u6b63\u78ba\u6838\u5c0d\uff0c\u4e0d\u518d\u8aa4\u5831\u7121\u6cd5\u9a57\u8b49\u76ee\u524d\u8a0a\u606f\u3002\n\u4e92\u52d5\u5f0f\u56de\u8986\u8f03\u591a\u6642\uff0c\u756b\u9762\u9644\u8fd1\u7684\u5167\u5bb9\u6703\u512a\u5148\u521d\u59cb\u5316\uff0c\u5716\u8868\u8207\u5716\u793a\u6539\u70ba\u5be6\u969b\u4f7f\u7528\u6642\u624d\u8f09\u5165\uff0c\u6e1b\u5c11\u958b\u555f\u8207\u6372\u52d5\u9577\u5c0d\u8a71\u7684\u5361\u9813\u3002\n\u4e92\u52d5\u5f0f\u56de\u8986\u6372\u51fa\u756b\u9762\u5f8c\u4fdd\u7559\u539f\u6709\u7248\u9762\uff0c\u6372\u56de\u6642\u4e0d\u518d\u91cd\u65b0\u6392\u7248\u3002\n\u5c0d\u8a71\u4e2d\u7684\u5716\u7247\u9644\u4ef6\u4ee5\u7b26\u5408\u986f\u793a\u5c3a\u5bf8\u7684\u7e2e\u5716\u5448\u73fe\uff0c\u958b\u555f\u9810\u89bd\u6642\u4ecd\u986f\u793a\u5b8c\u6574\u5716\u7247\u3002"
 }
