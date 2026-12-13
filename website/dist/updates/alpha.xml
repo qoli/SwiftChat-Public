@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (90) Alpha</title><description>以 Work with Apps 連接 ChatGPT Desktop 時，最後一則訊息含有檔案或圖片附件也能正確核對，不再誤報無法驗證目前訊息。
-互動式回覆較多時，畫面附近的內容會優先初始化，圖表與圖示改為實際使用時才載入，減少開啟與捲動長對話的卡頓。
-互動式回覆捲出畫面後保留原有版面，捲回時不再重新排版。
-對話中的圖片附件以符合顯示尺寸的縮圖呈現，開啟預覽時仍顯示完整圖片。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.90/SwiftChat-0.1.0-90-macOS.zip" length="30329359" type="application/octet-stream" sparkle:version="90" sparkle:shortVersionString="0.1.0" sparkle:edSignature="QyvvCPQRmHAyieSDG62Ttnw2R6PZKbZW+aa3P879SgIq08Xv8Y1YOwfD/Q6GUyA4RVjeGr99cyzPyK2bhL1CBA==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (92) Alpha</title><description>- ChatGPT 的瀏覽結果會顯示在回覆的活動內容中，不再因此出現內容不完整的警告。
+- 回覆產生後才補上的引用來源，會更新到已顯示的訊息。
+- 模型選單依帳號可用的模型分類顯示，管理員停用或隱藏的模型不再列出；伺服器提供服務等級選項時會一併列出，送出時套用所選等級。
+- 上傳附件前會先檢查帳號的檔案大小、數量與上傳限制；管理員停用傳送或限制特定模型時，訊息會在送出前被擋下。
+- 圖片生成與長時間推理等非同步回覆中斷連線後，會依伺服器建議的間隔繼續確認進度；伺服器要求稍後再試時依指示延後，串流無法續傳時改從對話紀錄確認結果。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.92/SwiftChat-0.1.0-92-macOS.zip" length="30335614" type="application/octet-stream" sparkle:version="92" sparkle:shortVersionString="0.1.0" sparkle:edSignature="qs6j4HMqviTCuzR2DR3+aioXw+oNbX/lrGC9Knus3x4os9R9NfJlHaA+XThstKEih6ftMtkEtnAVclwNIqs3BQ==" /></item></channel></rss>
