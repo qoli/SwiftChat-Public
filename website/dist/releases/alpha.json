@@ -3,14 +3,14 @@
   "channel": "alpha",
   "platform": "macos",
   "version": "0.1.0",
-  "build": "92",
-  "tag": "v0.1.0-alpha.92",
-  "publishedAt": "2026-12-13T05:43:47.388263Z",
-  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.92",
-  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.92/SwiftChat-0.1.0-92-macOS.zip",
-  "sha256": "8b506e7dfa9c5ddbce4cfb5798aa28a86c5eebc63d2ed4924b0b199002120535",
-  "length": 30335614,
-  "sparkleEdSignature": "qs6j4HMqviTCuzR2DR3+aioXw+oNbX/lrGC9Knus3x4os9R9NfJlHaA+XThstKEih6ftMtkEtnAVclwNIqs3BQ==",
+  "build": "93",
+  "tag": "v0.1.0-alpha.93",
+  "publishedAt": "2026-12-13T14:32:22.400784Z",
+  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.93",
+  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.93/SwiftChat-0.1.0-93-macOS.zip",
+  "sha256": "7baaa8cfa713543f5c808a13b2af2db46aee32fcfa0c41550ee453ffb5c6ee11",
+  "length": 30339972,
+  "sparkleEdSignature": "7xy90Mu+WyX8xi2Em0AlW+7T9XjtpebkGi+tGke0tYtmdyjYv7CmT2p1DK8ZqO0pLE/RTNJPOAKIJHgkTqS+CQ==",
   "minimumSystemVersion": "26.0",
-  "notes": "- ChatGPT \u7684\u700f\u89bd\u7d50\u679c\u6703\u986f\u793a\u5728\u56de\u8986\u7684\u6d3b\u52d5\u5167\u5bb9\u4e2d\uff0c\u4e0d\u518d\u56e0\u6b64\u51fa\u73fe\u5167\u5bb9\u4e0d\u5b8c\u6574\u7684\u8b66\u544a\u3002\n- \u56de\u8986\u7522\u751f\u5f8c\u624d\u88dc\u4e0a\u7684\u5f15\u7528\u4f86\u6e90\uff0c\u6703\u66f4\u65b0\u5230\u5df2\u986f\u793a\u7684\u8a0a\u606f\u3002\n- \u6a21\u578b\u9078\u55ae\u4f9d\u5e33\u865f\u53ef\u7528\u7684\u6a21\u578b\u5206\u985e\u986f\u793a\uff0c\u7ba1\u7406\u54e1\u505c\u7528\u6216\u96b1\u85cf\u7684\u6a21\u578b\u4e0d\u518d\u5217\u51fa\uff1b\u4f3a\u670d\u5668\u63d0\u4f9b\u670d\u52d9\u7b49\u7d1a\u9078\u9805\u6642\u6703\u4e00\u4f75\u5217\u51fa\uff0c\u9001\u51fa\u6642\u5957\u7528\u6240\u9078\u7b49\u7d1a\u3002\n- \u4e0a\u50b3\u9644\u4ef6\u524d\u6703\u5148\u6aa2\u67e5\u5e33\u865f\u7684\u6a94\u6848\u5927\u5c0f\u3001\u6578\u91cf\u8207\u4e0a\u50b3\u9650\u5236\uff1b\u7ba1\u7406\u54e1\u505c\u7528\u50b3\u9001\u6216\u9650\u5236\u7279\u5b9a\u6a21\u578b\u6642\uff0c\u8a0a\u606f\u6703\u5728\u9001\u51fa\u524d\u88ab\u64cb\u4e0b\u3002\n- \u5716\u7247\u751f\u6210\u8207\u9577\u6642\u9593\u63a8\u7406\u7b49\u975e\u540c\u6b65\u56de\u8986\u4e2d\u65b7\u9023\u7dda\u5f8c\uff0c\u6703\u4f9d\u4f3a\u670d\u5668\u5efa\u8b70\u7684\u9593\u9694\u7e7c\u7e8c\u78ba\u8a8d\u9032\u5ea6\uff1b\u4f3a\u670d\u5668\u8981\u6c42\u7a0d\u5f8c\u518d\u8a66\u6642\u4f9d\u6307\u793a\u5ef6\u5f8c\uff0c\u4e32\u6d41\u7121\u6cd5\u7e8c\u50b3\u6642\u6539\u5f9e\u5c0d\u8a71\u7d00\u9304\u78ba\u8a8d\u7d50\u679c\u3002"
+  "notes": "- \u4fee\u6b63\u9577\u7bc7 ChatGPT Work \u5c0d\u8a71\u5728\u56de\u8986\u4e32\u6d41\u671f\u9593\u4ecb\u9762\u5361\u9813\u7684\u554f\u984c\u3002"
 }
