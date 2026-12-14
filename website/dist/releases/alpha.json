@@ -3,14 +3,14 @@
   "channel": "alpha",
   "platform": "macos",
   "version": "0.1.0",
-  "build": "93",
-  "tag": "v0.1.0-alpha.93",
-  "publishedAt": "2026-12-13T14:32:22.400784Z",
-  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.93",
-  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.93/SwiftChat-0.1.0-93-macOS.zip",
-  "sha256": "7baaa8cfa713543f5c808a13b2af2db46aee32fcfa0c41550ee453ffb5c6ee11",
-  "length": 30339972,
-  "sparkleEdSignature": "7xy90Mu+WyX8xi2Em0AlW+7T9XjtpebkGi+tGke0tYtmdyjYv7CmT2p1DK8ZqO0pLE/RTNJPOAKIJHgkTqS+CQ==",
+  "build": "94",
+  "tag": "v0.1.0-alpha.94",
+  "publishedAt": "2026-12-14T08:49:35.630104Z",
+  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.94",
+  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.94/SwiftChat-0.1.0-94-macOS.zip",
+  "sha256": "7caeb63b5df6a28c8532daf5460b9de2566e7f1494abcc6592e6441b9bec15ca",
+  "length": 30349223,
+  "sparkleEdSignature": "AByS8spxEMWpvMvzuEwOWKp5iSHfjKbpZkBy2wcFVCUVLzle/w72Rivi2aNbT0UbFeKAEYeWpYZwr0xHp+SqAg==",
   "minimumSystemVersion": "26.0",
-  "notes": "- \u4fee\u6b63\u9577\u7bc7 ChatGPT Work \u5c0d\u8a71\u5728\u56de\u8986\u4e32\u6d41\u671f\u9593\u4ecb\u9762\u5361\u9813\u7684\u554f\u984c\u3002"
+  "notes": "- ChatGPT \u56de\u8986\u7684\u7db2\u7ad9\u5f15\u7528\u6539\u4ee5\u4f86\u6e90\u7db2\u7ad9\u6a19\u7c64\u5448\u73fe\uff1b\u540c\u4e00\u8655\u6709\u591a\u500b\u4f86\u6e90\u6642\u986f\u793a\u300c+N\u300d\uff0c\u9ede\u9078\u53ef\u67e5\u770b\u5b8c\u6574\u4f86\u6e90\u6e05\u55ae\u3002\n- ChatGPT \u56de\u8986\u4e2d\u6c92\u6709\u5c0d\u61c9\u5167\u6587\u4f4d\u7f6e\u7684\u4f86\u6e90\u8173\u8a3b\uff0c\u4e0d\u518d\u986f\u793a\u6210\u5f15\u7528\u3002\n- \u56de\u8986\u4e2d\u7684\u9023\u7d50\u6703\u986f\u793a\u4f86\u6e90\u7db2\u7ad9\u5716\u793a\uff0c\u4e26\u6539\u7528\u85cd\u8272\u6a23\u5f0f\u3002\n- \u7a0b\u5f0f\u78bc\u5340\u584a\u7684\u8a9e\u8a00\u6a19\u793a\u8207\u8a9e\u6cd5\u9ad8\u4eae\u66f4\u6e05\u695a\uff08\u65b0\u589e Rust\uff09\uff0c\u4e26\u53ef\u5207\u63db\u81ea\u52d5\u63db\u884c\u3001\u8907\u88fd\u7a0b\u5f0f\u78bc\u3002\n- \u8868\u683c\u65b0\u589e\u8907\u88fd\u8207\u653e\u5927\u6aa2\u8996\uff0c\u653e\u5927\u5f8c\u6703\u56fa\u5b9a\u8868\u982d\uff0c\u65b9\u4fbf\u67e5\u770b\u9577\u8868\u683c\u3002"
 }
