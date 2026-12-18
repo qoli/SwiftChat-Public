@@ -9,7 +9,7 @@
   <link rel="canonical" href="https://swiftchat.ronniewong.cc/">
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="assets/site.css?v=14256f0566de">
-  <link rel="stylesheet" href="assets/landing.css?v=21e9f3c77f64">
+  <link rel="stylesheet" href="assets/landing.css?v=2f72e30187af">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SwiftChat">
     <meta property="og:title" content="SwiftChat — A little window. A better conversation.">
@@ -29,9 +29,8 @@
 <body class="landing">
   <a class="skip" href="#main">Skip to content</a>
   <header class="home-header home-wrap">
-    <a class="home-brand" href="./" aria-label="SwiftChat home"><img src="assets/icon.png" width="48" height="48" alt=""></a>
+    <a class="home-brand" href="./" aria-label="SwiftChat home"><img src="assets/icon.png" width="48" height="48" alt="">SwiftChat</a>
     <nav class="home-nav" aria-label="Main navigation">
-      <a href="./" aria-current="page">Home</a>
       <a href="blog/">Blog</a>
       <a href="changelog.html">Changelog</a>
       <a href="https://github.com/qoli/SwiftChat-Public">GitHub</a>
@@ -42,8 +41,8 @@
   <main id="main">
     <section class="home-hero home-wrap" aria-labelledby="hero-title">
       <div class="home-copy">
-        <h1 id="hero-title">A little window.<span>A better conversation.</span></h1>
-        <p class="home-lede">ChatGPT and your own AI services, in a compact native Mac app.</p>
+        <h1 id="hero-title">A little window. <span>A better conversation.</span></h1>
+        <p class="home-lede">Use ChatGPT or your own AI service in a native Mac window. Bring in a note, a web page, or a Terminal error without switching back and forth.</p>
         <p class="home-prerequisites" data-release-status>macOS alpha · See release details on GitHub</p>
         <div class="home-actions">
           <a class="home-button" data-download href="https://github.com/qoli/SwiftChat-Public/releases">View alpha releases</a>
@@ -51,21 +50,28 @@
         </div>
       </div>
       <figure class="home-demo home-conversation">
-        <div class="home-placeholder" role="img" aria-label="SwiftChat conversation image placeholder"></div>
-        <figcaption>ChatGPT, at home on your Mac.</figcaption>
+        <a href="assets/chat-window.png">
+          <img src="assets/chat-window.png" width="1618" height="1924" fetchpriority="high" alt="Enlarge a SwiftChat conversation with a Wi-Fi sensing diagram">
+        </a>
       </figure>
     </section>
 
     <section class="home-context home-section home-wrap" id="explore" aria-labelledby="context-title">
       <div class="home-split home-context-heading">
-        <h2 id="context-title">Bring the context.<span>Keep your place.</span></h2>
+        <h2 id="context-title">From travel notes <span>to a morning in Kyoto.</span></h2>
         <div class="home-copy">
-          <p class="home-lede">Recent Telegram messages. A page in Safari. An error in Terminal. Bring the text into your conversation, preview it, and choose what to share.</p>
+          <p class="home-lede">Connect TextEdit, preview your notes, then ask ChatGPT for a walking route that gets you back by noon.</p>
           <p class="home-note">Connected app context is read-only. Review it before sending.</p>
         </div>
       </div>
       <figure class="home-capture">
-        <div class="home-placeholder" role="img" aria-label="Connected app context image placeholder"></div>
+        <fieldset class="home-example">
+          <legend>Kyoto trip example</legend>
+          <label><input type="radio" name="step" checked>Preview notes</label>
+          <label><input type="radio" name="step">See itinerary</label>
+          <a href="assets/context.png"><img src="assets/context.png" width="2562" height="1344" loading="lazy" alt="Enlarge the TextEdit source preview and sharing options in SwiftChat"></a>
+          <a href="assets/conversation.png"><img src="assets/conversation.png" width="2562" height="1344" loading="lazy" alt="Enlarge the four-hour Kyoto itinerary with stops and walking times"></a>
+        </fieldset>
         <figcaption>Works with Safari, Terminal, TextEdit, Notes, Xcode, Codex, and native Telegram for macOS. <a href="support.html">Permissions depend on the source.</a></figcaption>
       </figure>
     </section>
@@ -82,20 +88,22 @@
         <p class="home-note">Provider subscriptions and usage charges are separate from SwiftChat.</p>
       </div>
       <figure class="home-demo home-accounts">
-        <div class="home-placeholder" role="img" aria-label="Accounts and services image placeholder"></div>
+        <a href="assets/accounts-window.png">
+          <img src="assets/accounts-window.png" width="1544" height="1440" loading="lazy" alt="Enlarge ChatGPT sign-in and connected AIChat services in Settings">
+        </a>
         <figcaption>Settings → Accounts &amp; Services</figcaption>
       </figure>
     </section>
 
     <section class="home-browser home-split home-section home-wrap" aria-labelledby="browser-title">
       <div class="home-copy">
-        <h2 id="browser-title">A browser<span>you can see.</span></h2>
-        <p class="home-lede">Ask AIChat to compare a few product pages. It can open tabs, read pages, follow links, fill forms, and take screenshots in the same browser you see.</p>
+        <h2 id="browser-title">Browse together <span>in the same window.</span></h2>
+        <p class="home-lede">Give AIChat a few hotel links. Watch it open tabs and read each page in SwiftChat’s browser. Follow the links yourself to check the details.</p>
         <p class="home-note">Browser tools require an AIChat model that supports tool calls. You can also use the browser on its own.</p>
       </div>
-      <figure class="home-demo home-browser-demo">
-        <div class="home-placeholder" role="img" aria-label="SwiftChat browser image placeholder"></div>
-        <figcaption>SwiftChat’s in-app browser.</figcaption>
+      <figure class="home-browser-demo">
+        <figcaption>Example request for AIChat</figcaption>
+        <blockquote>Compare these three hotels near Kyoto Station. Put the walking time, breakfast hours, and cancellation policy in a table. Link each hotel’s page.</blockquote>
       </figure>
     </section>
 
@@ -107,7 +115,7 @@
       </div>
       <div class="home-composer">
         <h3>A familiar composer</h3>
-        <p>Reference with <kbd>@</kbd>, attach files, and send with <kbd>Enter</kbd>. <kbd>Shift-Enter</kbd> starts a new line.</p>
+        <p>Attach a file or reference a source as you write.</p>
         <dl class="home-shortcuts">
           <div><dt>Reference</dt><dd><kbd>@</kbd></dd></div>
           <div><dt>Send</dt><dd><kbd>Enter</kbd></dd></div>
@@ -118,7 +126,7 @@
 
     <section class="home-finish home-wrap" aria-labelledby="download-title">
       <div>
-        <h2 id="download-title">Make room for a<span>better conversation.</span></h2>
+        <h2 id="download-title">Get SwiftChat <span>for Mac.</span></h2>
         <p class="home-prerequisites" data-release-status>macOS alpha · See release details on GitHub</p>
       </div>
       <div class="home-finish-actions">
