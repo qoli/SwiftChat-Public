@@ -1,7 +1,3 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (95) Alpha</title><description>- macOS 標題列現在會顯示目前頁面和模型或供應商名稱。新增對話和分享各有獨立按鈕，開新視窗、匯出和重新載入則收進「更多」選單。
-- 新增 ChatGPT 對話時，可直接從同一份清單選擇模型。即使首則訊息改變了對話類型，也會保留已選的模型和推理設定。
-- 切換對話後，各自的草稿都會保留。模型尚未就緒時也能先輸入，輸入框會提示如何繼續。
-- ChatGPT 歷史載入失敗時，可在側邊欄重試，已載入的對話仍可查看。
-- 修正 ChatGPT 斷線重連時，較舊的歷史紀錄可能讓已顯示的回覆變短的問題。
-- AIChat 未選模型時，點擊模型按鈕可直接開啟新對話設定。長時間使用工具時，若上下文編輯超過模型輸入上限，會保留上一版並提示原因。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.95/SwiftChat-0.1.0-95-macOS.zip" length="30422041" type="application/octet-stream" sparkle:version="95" sparkle:shortVersionString="0.1.0" sparkle:edSignature="JjdxyzZiXIpavlHqIJ6nGLhE76XqJeyGDoz8o+02UES/Neay1lvCqGPdgXp9553gM7Gshkn36AjCk512NzCcCg==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SwiftChat Alpha</title><link>https://swiftchat.ronniewong.cc</link><description>SwiftChat macOS alpha updates</description><item><title>SwiftChat 0.1.0 (96) Alpha</title><description>在 ChatGPT 中使用 Work with Apps 時，來源內容會與問題合併為同一則訊息送出。
+對話中的 Work with Apps 來源會各自顯示為可展開的來源卡片，問題文字則獨立顯示。</description><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.96/SwiftChat-0.1.0-96-macOS.zip" length="30423025" type="application/octet-stream" sparkle:version="96" sparkle:shortVersionString="0.1.0" sparkle:edSignature="ZEvvyTt5HfXK20obq6TTZ00IEvsHZE9BwJeiDbajMsnX/j6gGJQYfk0ZbJo/2QRyrwoNyqJKPJPoT2pIn4Q7Dw==" /></item></channel></rss>
