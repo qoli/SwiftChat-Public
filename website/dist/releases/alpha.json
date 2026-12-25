@@ -3,14 +3,14 @@
   "channel": "alpha",
   "platform": "macos",
   "version": "0.1.0",
-  "build": "96",
-  "tag": "v0.1.0-alpha.96",
-  "publishedAt": "2026-12-19T14:37:10.690432Z",
-  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.96",
-  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.96/SwiftChat-0.1.0-96-macOS.zip",
-  "sha256": "28d9101d0bb7b445b20deca0e739dd003c84a5fd48294bc8885082881ba8e393",
-  "length": 30423025,
-  "sparkleEdSignature": "ZEvvyTt5HfXK20obq6TTZ00IEvsHZE9BwJeiDbajMsnX/j6gGJQYfk0ZbJo/2QRyrwoNyqJKPJPoT2pIn4Q7Dw==",
+  "build": "98",
+  "tag": "v0.1.0-alpha.98",
+  "publishedAt": "2026-12-25T23:22:07.812153Z",
+  "releaseUrl": "https://github.com/qoli/SwiftChat-Public/releases/tag/v0.1.0-alpha.98",
+  "downloadUrl": "https://github.com/qoli/SwiftChat-Public/releases/download/v0.1.0-alpha.98/SwiftChat-0.1.0-98-macOS.zip",
+  "sha256": "fe0c92ec3e01e3b1a83ff3d45b566a5a3c12d1be20747f2cf64a5bb402212fb5",
+  "length": 30637673,
+  "sparkleEdSignature": "EoAFas9TluXWeKEHVXCnYX8aaIU7e84gartR0BdAon4x7+OlqgOOP2Z/aIzzFJp/QcJe7v4h/EcUL6WHeGkpAw==",
   "minimumSystemVersion": "26.0",
-  "notes": "\u5728 ChatGPT \u4e2d\u4f7f\u7528 Work with Apps \u6642\uff0c\u4f86\u6e90\u5167\u5bb9\u6703\u8207\u554f\u984c\u5408\u4f75\u70ba\u540c\u4e00\u5247\u8a0a\u606f\u9001\u51fa\u3002\n\u5c0d\u8a71\u4e2d\u7684 Work with Apps \u4f86\u6e90\u6703\u5404\u81ea\u986f\u793a\u70ba\u53ef\u5c55\u958b\u7684\u4f86\u6e90\u5361\u7247\uff0c\u554f\u984c\u6587\u5b57\u5247\u7368\u7acb\u986f\u793a\u3002"
+  "notes": "- \u5728 Foundation Models \u56de\u8986\u9014\u4e2d\u505c\u6b62\u6642\uff0c\u5df2\u7522\u751f\u7684\u90e8\u5206\u56de\u8986\u6703\u4fdd\u7559\u5728\u5c0d\u8a71\u4e2d\u3002"
 }
